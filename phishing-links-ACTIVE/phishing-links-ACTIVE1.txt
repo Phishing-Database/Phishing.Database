@@ -51508,6 +51508,8 @@ https://appdata.workshop-glocks.com/profile/skins/glock18
 https://app-defituna.github.io
 https://app-duckduckgo.com
 https://app-earthlink.com
+https://app-exodus.at
+https://app-exodus.at/g
 https://app-exodus.com.co
 https://app-exodus-wallet-auths.teachable.com/p/home
 https://app-exondus-os---wall-e.teachable.com/p/home
@@ -52733,6 +52735,7 @@ https://exchallengers.world
 https://exchallenges.net
 https://exd.co.com
 https://exds.gr.com
+https://exds-webapp.com
 https://exdus.teachable.com/p/home
 https://exlusive-ledger-cdn.teachable.com/p/home
 https://exo8.teachable.com/p/home
@@ -52743,6 +52746,11 @@ https://exoducs.co.com
 https://exodu-home-app1.teachable.com/p/home
 https://exodu-home-app-usen.teachable.com/p/home
 https://exodus-app.asia
+https://exodusapp.org
+https://exodusapp.us.com
+https://exodusapp.us.com/checking.php?t=24185994c141b3abeed1e434555a305d
+https://exodusapp.us.com/checking.php?t=3a6e59a528e9a2ff215bfab106d18612
+https://exodusapp.us.com/checking.php?t=40b0d9a5ea9f620cf3553c9c913e8eef
 https://exodusappworld-cdn.teachable.com/p/home
 https://exodus-auth-apps.teachable.com/p/home
 https://exodus-browser-extension.teachable.com/p/home
@@ -52807,6 +52815,7 @@ https://explore-exodusweb.teachable.com/p/home
 https://expose-ledger.teachable.com/p/home
 https://extension-exodus-web-wallet.teachable.com/p/home
 https://extent-exodus-cdn.teachable.com/p/home
+https://ex-trustwallet.com
 https://exxodus-wallet-extension.teachable.com/p/home
 https://ezchallenger.net
 https://ezchallengerz.pro
@@ -55690,6 +55699,7 @@ https://phantom-us.com
 https://phantom-us.com/checking.php?t=5f29c388e00eb83ec6da062e213c3a6d
 https://phantom-us.com/checking.php?t=a44efbb356c6bce7c7a76eeba7dc0613
 https://phantom-us.com/checking.php?t=a715eac6c4a5e20f6e5002f637c43ea0
+https://phantom-wallet.co
 https://phanton-wallet.fi-v2.to
 https://phaztech.com/ch
 https://philhealth.cam/ph
@@ -58916,6 +58926,10 @@ https://www.navyfederal-en.org/checking.php?t=7359ba3e7d70c712e8b4ea8587db33f3
 https://www.new.raze-x-leaggue.com
 https://www.news-dofus.com/fr/mmorpg/event/cadeaux/parchemin/succes.php
 https://www.official-atomic.com
+https://www.official-exodus.com
+https://www.official-exodus.com/checking.php
+https://www.official-exodus.com/checking.php?t=6bdf0b5fad5423388b7a25b49f49bc05
+https://www.official-exodus.com/checking.php?t=ce8763c82a28540c861fc6047f0b9bfd
 https://www.officialkmspico.com
 https://www.official-ledger.org
 https://www.official-phantom.com
