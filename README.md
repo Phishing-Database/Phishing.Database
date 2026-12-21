@@ -15,11 +15,11 @@ Join us in our mission to keep threat intelligence free and open-source by contr
 
 ---
 
-#### Version: V.2026-12-21.21
+#### Version: V.2026-12-21.23
 
-|                                             :boom: Latest Threats<br/>@ 21:30:22                                             |                                          :boom: Active Threats<br/>Monday 2026-12-21                                          |                                              Total Links<br/>Discovered Today                                               |
+|                                             :boom: Latest Threats<br/>@ 23:30:22                                             |                                          :boom: Active Threats<br/>Monday 2026-12-21                                          |                                              Total Links<br/>Discovered Today                                               |
 | :------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------: |
-| :warning: [60664](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-NOW.txt) | :warning: [0](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-today.txt) | [3](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-NEW-today.txt) |
+| :warning: [60665](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-NOW.txt) | :warning: [0](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-today.txt) | [3](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-NEW-today.txt) |
 
 ---
 
@@ -166,6 +166,7 @@ The **Safekeepers** team is entrusted with operating and maintaining the [Phishi
 These members have demonstrated exceptional trust through their direct contributions and ongoing support. We are honored to have them managing the heart of our data:
 
 - **Jason Go** ([@jasongodev](https://github.com/jasongodev))
+- **Jeff Mendez** ([@j-mendez])(https://github.com/j-mendez)
 - **Martín Gómez** ([@soymgomez](https://github.com/soymgomez))
 - **Samantha Fry** ([@benolot](https://github.com/benolot))
 - **Scott Petty** ([@g0d33p3rsec](https://github.com/g0d33p3rsec))
@@ -173,6 +174,7 @@ These members have demonstrated exceptional trust through their direct contribut
 - **[@ninjacatcher](https://github.com/ninjacatcher)**
 - **[@spirillen](https://github.com/spirillen)**
 - **[@Tomvivi](https://github.com/Tomvivi)**
+- **[@zerobait-taskforce](zerobait-taskforce)**
 
 > [!IMPORTANT]
 > Their vigilance ensures that every community contribution is validated, keeping our threat intelligence accurate and reliable for everyone.
