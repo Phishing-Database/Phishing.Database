@@ -17,7 +17,7 @@ Join us in our mission to keep threat intelligence free and open-source by contr
 
 #### Version: V.2026-12-26.14
 
-|                                             :boom: Latest Threats<br/>@ 14:04:47                                             |                                          :boom: Active Threats<br/>Saturday 2026-12-26                                          |                                              Total Links<br/>Discovered Today                                               |
+|                                             :boom: Latest Threats<br/>@ 14:33:41                                             |                                          :boom: Active Threats<br/>Saturday 2026-12-26                                          |                                              Total Links<br/>Discovered Today                                               |
 | :------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------: |
 | :warning: [60665](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-NOW.txt) | :warning: [0](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-today.txt) | [3](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-NEW-today.txt) |
 
@@ -73,6 +73,9 @@ The links below will direct you to the latest data files for this project.
 
 The checksums for the files are available in the [checksums repository](https://github.com/Phishing-Database/checksums).
 
+> [!NOTE]
+> Downloads are rate limited. See [Download Limits](#download-limits).
+
 | File Name                     | Official Source                                                      | Checksums                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | ----------------------------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ALL-phishing-domains.lst      | [Download](https://phish.co.za/latest/ALL-phishing-domains.lst)      | [md5](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/ALL-phishing-domains.lst.md5), [sha1](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/ALL-phishing-domains.lst.sha1), [sha256](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/ALL-phishing-domains.lst.sha256), [sha512](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/ALL-phishing-domains.lst.sha512)                     |
@@ -89,6 +92,28 @@ The checksums for the files are available in the [checksums repository](https://
 | phishing-links-INACTIVE.txt   | [Download](https://phish.co.za/latest/phishing-links-INACTIVE.txt)   | [md5](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/phishing-links-INACTIVE.txt.md5), [sha1](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/phishing-links-INACTIVE.txt.sha1), [sha256](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/phishing-links-INACTIVE.txt.sha256), [sha512](https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/phishing-links-INACTIVE.txt.sha512)         |
 
 _The files are updated regularly._
+
+### Download Limits
+
+To keep the lists fast and available for everyone, downloads from `https://phish.co.za/latest/` and `https://phish.co.za/frozen/` are rate limited:
+
+| Rule           | Value                                                        |
+| -------------- | ------------------------------------------------------------ |
+| Limit          | About **6 requests per minute** per IP address               |
+| Burst          | Up to 8 requests at once                                     |
+| Over the limit | **HTTP 429** (Too Many Requests)                             |
+| Repeated abuse | The IP address is **blocked for 4 hours**                    |
+
+**Only download what changed.** Files are served with `ETag` and `Last-Modified` headers. Send them back with your next request, and you get a short **304 Not Modified** if nothing changed:
+
+```sh
+file=ALL-phishing-domains.lst
+curl -fsS --etag-compare "$file.etag" --etag-save "$file.etag" \
+     -o "$file" "https://phish.co.za/latest/$file"
+```
+
+> [!TIP]
+> Downloading several files? Wait about 10 seconds between requests. If you build an app or service, please download the lists once and distribute them from your own server.
 
 ---
 
