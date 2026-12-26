@@ -15,9 +15,9 @@ Join us in our mission to keep threat intelligence free and open-source by contr
 
 ---
 
-#### Version: V.2026-12-25.09
+#### Version: V.2026-12-26.14
 
-|                                             :boom: Latest Threats<br/>@ 09:30:22                                             |                                          :boom: Active Threats<br/>Friday 2026-12-25                                          |                                              Total Links<br/>Discovered Today                                               |
+|                                             :boom: Latest Threats<br/>@ 14:04:47                                             |                                          :boom: Active Threats<br/>Saturday 2026-12-26                                          |                                              Total Links<br/>Discovered Today                                               |
 | :------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------: |
 | :warning: [60665](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-NOW.txt) | :warning: [0](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-today.txt) | [3](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-NEW-today.txt) |
 
@@ -118,6 +118,9 @@ We welcome and encourage manual contributions!
 
 Please note that all changes are managed in our [Phishing Source Repository](https://github.com/Phishing-Database/phishing).
 
+> [!IMPORTANT]
+> Only submit data that you found yourself or have the right to share. See the [contribution rules](https://github.com/Phishing-Database/phishing#additions).
+
 Please use the matrix below to identify the correct file based on your intended action:
 
 | Action    | Intent         | Data Type  | File to Edit                                                                                                    |
@@ -208,3 +211,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+> [!NOTE]
+> Large phishing campaigns reach many people, so the same entries may appear in several lists independently. We don't keep origin records for every entry, so we can't guarantee that none of them are subject to third-party terms.
