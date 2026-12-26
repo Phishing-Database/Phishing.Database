@@ -15,9 +15,9 @@ Join us in our mission to keep threat intelligence free and open-source by contr
 
 ---
 
-#### Version: V.2026-12-26.14
+#### Version: V.2026-12-26.16
 
-|                                             :boom: Latest Threats<br/>@ 14:33:41                                             |                                          :boom: Active Threats<br/>Saturday 2026-12-26                                          |                                              Total Links<br/>Discovered Today                                               |
+|                                             :boom: Latest Threats<br/>@ 16:43:46                                             |                                          :boom: Active Threats<br/>Saturday 2026-12-26                                          |                                              Total Links<br/>Discovered Today                                               |
 | :------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------: |
 | :warning: [60665](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-NOW.txt) | :warning: [0](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-ACTIVE-today.txt) | [3](https://github.com/Phishing-Database/Phishing.Database/blob/master/phishing-links-NEW-today.txt) |
 
@@ -97,20 +97,26 @@ _The files are updated regularly._
 
 To keep the lists fast and available for everyone, downloads from `https://phish.co.za/latest/` and `https://phish.co.za/frozen/` are rate limited:
 
-| Rule           | Value                                                        |
-| -------------- | ------------------------------------------------------------ |
-| Limit          | About **6 requests per minute** per IP address               |
-| Burst          | Up to 8 requests at once                                     |
-| Over the limit | **HTTP 429** (Too Many Requests)                             |
-| Repeated abuse | The IP address is **blocked for 4 hours**                    |
+| Rule           | Value                                          |
+| -------------- | ---------------------------------------------- |
+| Limit          | About **6 requests per minute** per IP address |
+| Burst          | Up to 8 requests at once                       |
+| Over the limit | **HTTP 429** (Too Many Requests)               |
+| Repeated abuse | The IP address is **blocked for 4 hours**      |
 
-**Only download what changed.** Files are served with `ETag` and `Last-Modified` headers. Send them back with your next request, and you get a short **304 Not Modified** if nothing changed:
+**Only download what changed.** Files are served with `ETag` and `Last-Modified` headers. Send them back with your next request, and you get a short **304 Not Modified** if nothing changed.
+
+**Use compression.** The text lists (`.txt` and `.lst`) are also served gzip-compressed from the same URLs, which makes downloads much smaller. For example, `phishing-domains-ACTIVE.txt` is about 67% smaller. Browsers do this automatically. In your own code, send `Accept-Encoding: gzip`.
+
+With curl, this does both:
 
 ```sh
 file=ALL-phishing-domains.lst
-curl -fsS --etag-compare "$file.etag" --etag-save "$file.etag" \
+curl -fsS --compressed --etag-compare "$file.etag" --etag-save "$file.etag" \
      -o "$file" "https://phish.co.za/latest/$file"
 ```
+
+The saved file is the normal, uncompressed list, so the checksums still match. If your code doesn't unpack gzip by itself, unpack the file before checking it.
 
 > [!TIP]
 > Downloading several files? Wait about 10 seconds between requests. If you build an app or service, please download the lists once and distribute them from your own server.
