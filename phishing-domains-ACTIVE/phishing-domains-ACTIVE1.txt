@@ -296441,6 +296441,7 @@ microsoft365.com.admin-mcas-df.ms
 microsoft365.com.mcas-df-gov.ms
 microsoft365ecommerce.com
 microsoft365.inh.com.au
+microsoft-365-office.openai-service.world
 microsoft365.one
 microsoft-365-ow.weebly.com
 microsoft365page.live
@@ -370697,5 +370698,3 @@ rtxyc.co.vu
 rty-107136.weeblysite.com
 rty345wr4t.ga
 rty65cvfcomedicbilbyuqmy95147.uc.r.appspot.com
-rty.ap0p.cn
-rtydf.drg1.cn
